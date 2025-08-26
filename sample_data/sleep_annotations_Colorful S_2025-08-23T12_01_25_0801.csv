@@ -1,0 +1,27 @@
+timestamp,hour_before_pc,filename,clock_time_visible,sleep_state,notes
+2025-08-22 09:01,27,sleep_snapshot_20250822_0901_frame000.jpg,8:15 AM,asleep,Reading light on. On back. Hat on. No cat. 
+I can't really tell with the reading light on if the bureau light is on as well. If the brighter; closer; reading light is on; the bureau light doesn't really have any significance. I will want to make a rule about this as we move toward coding.
+2025-08-22 10:01,26,sleep_snapshot_20250822_1001_frame001.jpg,09:15 AM,awake,I think I see his hand. Washed out by the reading light; which is on. Looks like the cat has returned.
+2025-08-22 11:01,25,sleep_snapshot_20250822_1101_frame002.jpg,10:15 AM,awake,Reading on phone. Reading light on. No cat.
+2025-08-22 12:01,24,sleep_snapshot_20250822_1201_frame003.jpg,11:15 am,awake,On left side. Appears to be reading. Could be eating; back is to the camera. Reading light on. No cat.
+2025-08-22 13:01,23,sleep_snapshot_20250822_1301_frame004.jpg,12:15 PM,unknown,OOB. We need an out-of-bed state. 
+No cat; reading light is out. Natural light and possibly bureau light illuminate the room.
+2025-08-22 15:01,21,sleep_snapshot_20250822_1501_frame005.jpg,1:15 PM,awake,On left side. Reading light is out. Not sure what he's doing. Room illuminated daylight and or bureau light. No cat.
+2025-08-22 16:01,20,sleep_snapshot_20250822_1601_frame006.jpg,2:15 PM,unknown,OOB. Clock is hard to see. Reading light on. Something is blowing out something white in the chair by the window. Natural light? Bureau light? Other notes tell me senior is upstairs on call with his financial people.
+2025-08-22 17:01,19,sleep_snapshot_20250822_1701_frame007.jpg,3:15 PM,unknown,Not sure what I'm seeing. Blurry. Reading light is out. Room illuminated.
+2025-08-22 18:01,18,sleep_snapshot_20250822_1801_frame008.jpg,4:14 PM,awake,Reading light on. I think I'm seeing the hand holding the phone; so I will say he is reading.
+2025-08-22 19:01,17,sleep_snapshot_20250822_1901_frame009.jpg,5:15 PM,unknown,Reading light on; OOB it seems.
+2025-08-22 20:01,16,sleep_snapshot_20250822_2001_frame010.jpg,6:15 PM,asleep,Maybe asleep. Appears to be on left side; head down. Reading light is on.
+2025-08-22 22:01,14,sleep_snapshot_20250822_2201_frame011.jpg,7:15 PM,awake,Reading light on. Hand on foot. Can't see his upper body.
+2025-08-22 23:01,13,sleep_snapshot_20250822_2301_frame012.jpg,8:15 PM,unknown,Reading light on. Image blown out. Not sure if he's in the bed or not.
+2025-08-23 00:01,12,sleep_snapshot_20250823_0001_frame013.jpg,9:15 PM,asleep,Reading light on. Appears to be on his left side lying down with the covers pulled up.
+2025-08-23 01:01,11,sleep_snapshot_20250823_0101_frame014.jpg,10:15 PM,asleep,Reading light out. Bureau light out. Cannot see clock. 10:15 PM is a guess based on previous frame.
+2025-08-23 02:01,10,sleep_snapshot_20250823_0201_frame015.jpg,11:15 PM,asleep,All lights out. Same scenario as previous frame but ambiant light tells me it is a different capture. Time; again; is a surmise.
+2025-08-23 03:01,9,sleep_snapshot_20250823_0301_frame016.jpg,12:15 AM,asleep,All lights out. Same scenario as previous frames but again I can tell it's a new capture.
+2025-08-23 04:01,8,sleep_snapshot_20250823_0401_frame017.jpg,1:15 AM,asleep,All lights out. New capture. Same scenario relative to clock visibility.
+2025-08-23 06:01,6,sleep_snapshot_20250823_0601_frame018.jpg,2:15 AM,asleep,All lights out. THIS frame does NOT appear to be different from the previous one. Clock not visible.
+2025-08-23 07:01,5,sleep_snapshot_20250823_0701_frame019.jpg,3:15 AM,asleep,All lights out. THIS frame does NOT appear to be different from the previous one. Clock not visible.
+2025-08-23 08:01,4,sleep_snapshot_20250823_0801_frame020.jpg,4:15 AM,asleep,All lights out. THIS frame does NOT appear to be different from the previous one. Clock not visible.
+2025-08-23 09:01,3,sleep_snapshot_20250823_0901_frame021.jpg,5:15 AM,unknown,Reading light on -- senior must have been awake long enough to turn it on though the scene is sufficiently blown out I can't make him out in the bed.
+2025-08-23 10:01,2,sleep_snapshot_20250823_1001_frame022.jpg,6:15 AM,asleep,Shot seems to be the same as the one I logged as 4:15 AM. Clock not visible. All lights out.
+2025-08-23 11:01,1,sleep_snapshot_20250823_1101_frame023.jpg,7:15 AM,asleep,On belly asleep. Reading light out. Daylight and/or bureau light illuminating room. No cat.

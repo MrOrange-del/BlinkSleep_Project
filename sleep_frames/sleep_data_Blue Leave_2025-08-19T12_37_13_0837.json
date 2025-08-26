@@ -1,0 +1,213 @@
+{
+  "video_file": "C:/BlinkSleep_ASUS/Blink_Photo_Capture_Videos/Blue Leave_2025-08-19T12_37_13_0837.mp4",
+  "pc_timestamp": "2025-08-19T12:37:13",
+  "extraction_timestamp": "2025-08-23T20:08:00.531698",
+  "video_properties": {
+    "fps": 0.8681183534688562,
+    "total_frames": 24,
+    "duration_seconds": 27.646
+  },
+  "extraction_settings": {
+    "frame_interval": 1,
+    "snapshots_extracted": 24
+  },
+  "snapshots": [
+    {
+      "frame_number": 0,
+      "video_timestamp_seconds": 0.0,
+      "estimated_capture_time": "2025-08-18T09:37:13",
+      "hours_before_pc": 27,
+      "filename": "sleep_snapshot_20250818_0937_frame000.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_0937_frame000.jpg"
+    },
+    {
+      "frame_number": 1,
+      "video_timestamp_seconds": 1.1519166666666667,
+      "estimated_capture_time": "2025-08-18T10:37:13",
+      "hours_before_pc": 26,
+      "filename": "sleep_snapshot_20250818_1037_frame001.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_1037_frame001.jpg"
+    },
+    {
+      "frame_number": 2,
+      "video_timestamp_seconds": 2.3038333333333334,
+      "estimated_capture_time": "2025-08-18T11:37:13",
+      "hours_before_pc": 25,
+      "filename": "sleep_snapshot_20250818_1137_frame002.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_1137_frame002.jpg"
+    },
+    {
+      "frame_number": 3,
+      "video_timestamp_seconds": 3.45575,
+      "estimated_capture_time": "2025-08-18T12:37:13",
+      "hours_before_pc": 24,
+      "filename": "sleep_snapshot_20250818_1237_frame003.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_1237_frame003.jpg"
+    },
+    {
+      "frame_number": 4,
+      "video_timestamp_seconds": 4.607666666666667,
+      "estimated_capture_time": "2025-08-18T13:37:13",
+      "hours_before_pc": 23,
+      "filename": "sleep_snapshot_20250818_1337_frame004.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_1337_frame004.jpg"
+    },
+    {
+      "frame_number": 5,
+      "video_timestamp_seconds": 5.7595833333333335,
+      "estimated_capture_time": "2025-08-18T15:37:13",
+      "hours_before_pc": 21,
+      "filename": "sleep_snapshot_20250818_1537_frame005.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_1537_frame005.jpg"
+    },
+    {
+      "frame_number": 6,
+      "video_timestamp_seconds": 6.9115,
+      "estimated_capture_time": "2025-08-18T16:37:13",
+      "hours_before_pc": 20,
+      "filename": "sleep_snapshot_20250818_1637_frame006.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_1637_frame006.jpg"
+    },
+    {
+      "frame_number": 7,
+      "video_timestamp_seconds": 8.063416666666667,
+      "estimated_capture_time": "2025-08-18T17:37:13",
+      "hours_before_pc": 19,
+      "filename": "sleep_snapshot_20250818_1737_frame007.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_1737_frame007.jpg"
+    },
+    {
+      "frame_number": 8,
+      "video_timestamp_seconds": 9.215333333333334,
+      "estimated_capture_time": "2025-08-18T18:37:13",
+      "hours_before_pc": 18,
+      "filename": "sleep_snapshot_20250818_1837_frame008.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_1837_frame008.jpg"
+    },
+    {
+      "frame_number": 9,
+      "video_timestamp_seconds": 10.36725,
+      "estimated_capture_time": "2025-08-18T19:37:13",
+      "hours_before_pc": 17,
+      "filename": "sleep_snapshot_20250818_1937_frame009.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_1937_frame009.jpg"
+    },
+    {
+      "frame_number": 10,
+      "video_timestamp_seconds": 11.519166666666667,
+      "estimated_capture_time": "2025-08-18T20:37:13",
+      "hours_before_pc": 16,
+      "filename": "sleep_snapshot_20250818_2037_frame010.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_2037_frame010.jpg"
+    },
+    {
+      "frame_number": 11,
+      "video_timestamp_seconds": 12.671083333333334,
+      "estimated_capture_time": "2025-08-18T22:37:13",
+      "hours_before_pc": 14,
+      "filename": "sleep_snapshot_20250818_2237_frame011.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_2237_frame011.jpg"
+    },
+    {
+      "frame_number": 12,
+      "video_timestamp_seconds": 13.823,
+      "estimated_capture_time": "2025-08-18T23:37:13",
+      "hours_before_pc": 13,
+      "filename": "sleep_snapshot_20250818_2337_frame012.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250818_2337_frame012.jpg"
+    },
+    {
+      "frame_number": 13,
+      "video_timestamp_seconds": 14.974916666666667,
+      "estimated_capture_time": "2025-08-19T00:37:13",
+      "hours_before_pc": 12,
+      "filename": "sleep_snapshot_20250819_0037_frame013.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250819_0037_frame013.jpg"
+    },
+    {
+      "frame_number": 14,
+      "video_timestamp_seconds": 16.126833333333334,
+      "estimated_capture_time": "2025-08-19T01:37:13",
+      "hours_before_pc": 11,
+      "filename": "sleep_snapshot_20250819_0137_frame014.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250819_0137_frame014.jpg"
+    },
+    {
+      "frame_number": 15,
+      "video_timestamp_seconds": 17.27875,
+      "estimated_capture_time": "2025-08-19T02:37:13",
+      "hours_before_pc": 10,
+      "filename": "sleep_snapshot_20250819_0237_frame015.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250819_0237_frame015.jpg"
+    },
+    {
+      "frame_number": 16,
+      "video_timestamp_seconds": 18.430666666666667,
+      "estimated_capture_time": "2025-08-19T03:37:13",
+      "hours_before_pc": 9,
+      "filename": "sleep_snapshot_20250819_0337_frame016.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250819_0337_frame016.jpg"
+    },
+    {
+      "frame_number": 17,
+      "video_timestamp_seconds": 19.582583333333332,
+      "estimated_capture_time": "2025-08-19T04:37:13",
+      "hours_before_pc": 8,
+      "filename": "sleep_snapshot_20250819_0437_frame017.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250819_0437_frame017.jpg"
+    },
+    {
+      "frame_number": 18,
+      "video_timestamp_seconds": 20.7345,
+      "estimated_capture_time": "2025-08-19T06:37:13",
+      "hours_before_pc": 6,
+      "filename": "sleep_snapshot_20250819_0637_frame018.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250819_0637_frame018.jpg"
+    },
+    {
+      "frame_number": 19,
+      "video_timestamp_seconds": 21.886416666666666,
+      "estimated_capture_time": "2025-08-19T07:37:13",
+      "hours_before_pc": 5,
+      "filename": "sleep_snapshot_20250819_0737_frame019.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250819_0737_frame019.jpg"
+    },
+    {
+      "frame_number": 20,
+      "video_timestamp_seconds": 23.038333333333334,
+      "estimated_capture_time": "2025-08-19T08:37:13",
+      "hours_before_pc": 4,
+      "filename": "sleep_snapshot_20250819_0837_frame020.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250819_0837_frame020.jpg"
+    },
+    {
+      "frame_number": 21,
+      "video_timestamp_seconds": 24.19025,
+      "estimated_capture_time": "2025-08-19T09:37:13",
+      "hours_before_pc": 3,
+      "filename": "sleep_snapshot_20250819_0937_frame021.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250819_0937_frame021.jpg"
+    },
+    {
+      "frame_number": 22,
+      "video_timestamp_seconds": 25.342166666666667,
+      "estimated_capture_time": "2025-08-19T10:37:13",
+      "hours_before_pc": 2,
+      "filename": "sleep_snapshot_20250819_1037_frame022.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250819_1037_frame022.jpg"
+    },
+    {
+      "frame_number": 23,
+      "video_timestamp_seconds": 26.494083333333332,
+      "estimated_capture_time": "2025-08-19T11:37:13",
+      "hours_before_pc": 1,
+      "filename": "sleep_snapshot_20250819_1137_frame023.jpg",
+      "file_path": "sleep_frames\\sleep_snapshot_20250819_1137_frame023.jpg"
+    }
+  ],
+  "time_range": {
+    "earliest_snapshot": "2025-08-18T09:37:13",
+    "latest_snapshot": "2025-08-19T11:37:13",
+    "hours_covered": 24
+  }
+}

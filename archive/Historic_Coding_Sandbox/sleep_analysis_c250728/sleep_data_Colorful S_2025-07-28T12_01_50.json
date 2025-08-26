@@ -1,0 +1,365 @@
+{
+  "video_file": "Colorful S_2025-07-28T12_01_50.mp4",
+  "pc_timestamp": "2025-07-28T08:01:00",
+  "extraction_timestamp": "2025-07-28T22:23:53.435803",
+  "video_properties": {
+    "fps": 1.4333333333333333,
+    "total_frames": 43,
+    "duration_seconds": 30.0
+  },
+  "extraction_settings": {
+    "frame_interval": 1,
+    "snapshots_extracted": 43
+  },
+  "snapshots": [
+    {
+      "frame_number": 0,
+      "video_timestamp_seconds": 0.0,
+      "estimated_capture_time": "2025-07-27T02:01:00",
+      "hours_before_pc": 30,
+      "filename": "sleep_snapshot_20250727_0201_frame000.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_0201_frame000.jpg"
+    },
+    {
+      "frame_number": 1,
+      "video_timestamp_seconds": 0.6976744186046512,
+      "estimated_capture_time": "2025-07-27T03:01:00",
+      "hours_before_pc": 29,
+      "filename": "sleep_snapshot_20250727_0301_frame001.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_0301_frame001.jpg"
+    },
+    {
+      "frame_number": 2,
+      "video_timestamp_seconds": 1.3953488372093024,
+      "estimated_capture_time": "2025-07-27T04:01:00",
+      "hours_before_pc": 28,
+      "filename": "sleep_snapshot_20250727_0401_frame002.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_0401_frame002.jpg"
+    },
+    {
+      "frame_number": 3,
+      "video_timestamp_seconds": 2.0930232558139537,
+      "estimated_capture_time": "2025-07-27T05:01:00",
+      "hours_before_pc": 27,
+      "filename": "sleep_snapshot_20250727_0501_frame003.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_0501_frame003.jpg"
+    },
+    {
+      "frame_number": 4,
+      "video_timestamp_seconds": 2.7906976744186047,
+      "estimated_capture_time": "2025-07-27T05:01:00",
+      "hours_before_pc": 27,
+      "filename": "sleep_snapshot_20250727_0501_frame004.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_0501_frame004.jpg"
+    },
+    {
+      "frame_number": 5,
+      "video_timestamp_seconds": 3.488372093023256,
+      "estimated_capture_time": "2025-07-27T06:01:00",
+      "hours_before_pc": 26,
+      "filename": "sleep_snapshot_20250727_0601_frame005.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_0601_frame005.jpg"
+    },
+    {
+      "frame_number": 6,
+      "video_timestamp_seconds": 4.186046511627907,
+      "estimated_capture_time": "2025-07-27T07:01:00",
+      "hours_before_pc": 25,
+      "filename": "sleep_snapshot_20250727_0701_frame006.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_0701_frame006.jpg"
+    },
+    {
+      "frame_number": 7,
+      "video_timestamp_seconds": 4.883720930232558,
+      "estimated_capture_time": "2025-07-27T07:01:00",
+      "hours_before_pc": 25,
+      "filename": "sleep_snapshot_20250727_0701_frame007.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_0701_frame007.jpg"
+    },
+    {
+      "frame_number": 8,
+      "video_timestamp_seconds": 5.5813953488372094,
+      "estimated_capture_time": "2025-07-27T08:01:00",
+      "hours_before_pc": 24,
+      "filename": "sleep_snapshot_20250727_0801_frame008.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_0801_frame008.jpg"
+    },
+    {
+      "frame_number": 9,
+      "video_timestamp_seconds": 6.27906976744186,
+      "estimated_capture_time": "2025-07-27T09:01:00",
+      "hours_before_pc": 23,
+      "filename": "sleep_snapshot_20250727_0901_frame009.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_0901_frame009.jpg"
+    },
+    {
+      "frame_number": 10,
+      "video_timestamp_seconds": 6.976744186046512,
+      "estimated_capture_time": "2025-07-27T09:01:00",
+      "hours_before_pc": 23,
+      "filename": "sleep_snapshot_20250727_0901_frame010.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_0901_frame010.jpg"
+    },
+    {
+      "frame_number": 11,
+      "video_timestamp_seconds": 7.674418604651163,
+      "estimated_capture_time": "2025-07-27T10:01:00",
+      "hours_before_pc": 22,
+      "filename": "sleep_snapshot_20250727_1001_frame011.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1001_frame011.jpg"
+    },
+    {
+      "frame_number": 12,
+      "video_timestamp_seconds": 8.372093023255815,
+      "estimated_capture_time": "2025-07-27T11:01:00",
+      "hours_before_pc": 21,
+      "filename": "sleep_snapshot_20250727_1101_frame012.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1101_frame012.jpg"
+    },
+    {
+      "frame_number": 13,
+      "video_timestamp_seconds": 9.069767441860465,
+      "estimated_capture_time": "2025-07-27T12:01:00",
+      "hours_before_pc": 20,
+      "filename": "sleep_snapshot_20250727_1201_frame013.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1201_frame013.jpg"
+    },
+    {
+      "frame_number": 14,
+      "video_timestamp_seconds": 9.767441860465116,
+      "estimated_capture_time": "2025-07-27T12:01:00",
+      "hours_before_pc": 20,
+      "filename": "sleep_snapshot_20250727_1201_frame014.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1201_frame014.jpg"
+    },
+    {
+      "frame_number": 15,
+      "video_timestamp_seconds": 10.465116279069766,
+      "estimated_capture_time": "2025-07-27T13:01:00",
+      "hours_before_pc": 19,
+      "filename": "sleep_snapshot_20250727_1301_frame015.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1301_frame015.jpg"
+    },
+    {
+      "frame_number": 16,
+      "video_timestamp_seconds": 11.162790697674419,
+      "estimated_capture_time": "2025-07-27T14:01:00",
+      "hours_before_pc": 18,
+      "filename": "sleep_snapshot_20250727_1401_frame016.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1401_frame016.jpg"
+    },
+    {
+      "frame_number": 17,
+      "video_timestamp_seconds": 11.86046511627907,
+      "estimated_capture_time": "2025-07-27T14:01:00",
+      "hours_before_pc": 18,
+      "filename": "sleep_snapshot_20250727_1401_frame017.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1401_frame017.jpg"
+    },
+    {
+      "frame_number": 18,
+      "video_timestamp_seconds": 12.55813953488372,
+      "estimated_capture_time": "2025-07-27T15:01:00",
+      "hours_before_pc": 17,
+      "filename": "sleep_snapshot_20250727_1501_frame018.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1501_frame018.jpg"
+    },
+    {
+      "frame_number": 19,
+      "video_timestamp_seconds": 13.255813953488373,
+      "estimated_capture_time": "2025-07-27T16:01:00",
+      "hours_before_pc": 16,
+      "filename": "sleep_snapshot_20250727_1601_frame019.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1601_frame019.jpg"
+    },
+    {
+      "frame_number": 20,
+      "video_timestamp_seconds": 13.953488372093023,
+      "estimated_capture_time": "2025-07-27T16:01:00",
+      "hours_before_pc": 16,
+      "filename": "sleep_snapshot_20250727_1601_frame020.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1601_frame020.jpg"
+    },
+    {
+      "frame_number": 21,
+      "video_timestamp_seconds": 14.651162790697674,
+      "estimated_capture_time": "2025-07-27T17:01:00",
+      "hours_before_pc": 15,
+      "filename": "sleep_snapshot_20250727_1701_frame021.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1701_frame021.jpg"
+    },
+    {
+      "frame_number": 22,
+      "video_timestamp_seconds": 15.348837209302326,
+      "estimated_capture_time": "2025-07-27T18:01:00",
+      "hours_before_pc": 14,
+      "filename": "sleep_snapshot_20250727_1801_frame022.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1801_frame022.jpg"
+    },
+    {
+      "frame_number": 23,
+      "video_timestamp_seconds": 16.046511627906977,
+      "estimated_capture_time": "2025-07-27T19:01:00",
+      "hours_before_pc": 13,
+      "filename": "sleep_snapshot_20250727_1901_frame023.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1901_frame023.jpg"
+    },
+    {
+      "frame_number": 24,
+      "video_timestamp_seconds": 16.74418604651163,
+      "estimated_capture_time": "2025-07-27T19:01:00",
+      "hours_before_pc": 13,
+      "filename": "sleep_snapshot_20250727_1901_frame024.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_1901_frame024.jpg"
+    },
+    {
+      "frame_number": 25,
+      "video_timestamp_seconds": 17.441860465116278,
+      "estimated_capture_time": "2025-07-27T20:01:00",
+      "hours_before_pc": 12,
+      "filename": "sleep_snapshot_20250727_2001_frame025.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_2001_frame025.jpg"
+    },
+    {
+      "frame_number": 26,
+      "video_timestamp_seconds": 18.13953488372093,
+      "estimated_capture_time": "2025-07-27T21:01:00",
+      "hours_before_pc": 11,
+      "filename": "sleep_snapshot_20250727_2101_frame026.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_2101_frame026.jpg"
+    },
+    {
+      "frame_number": 27,
+      "video_timestamp_seconds": 18.837209302325583,
+      "estimated_capture_time": "2025-07-27T21:01:00",
+      "hours_before_pc": 11,
+      "filename": "sleep_snapshot_20250727_2101_frame027.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_2101_frame027.jpg"
+    },
+    {
+      "frame_number": 28,
+      "video_timestamp_seconds": 19.53488372093023,
+      "estimated_capture_time": "2025-07-27T22:01:00",
+      "hours_before_pc": 10,
+      "filename": "sleep_snapshot_20250727_2201_frame028.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_2201_frame028.jpg"
+    },
+    {
+      "frame_number": 29,
+      "video_timestamp_seconds": 20.232558139534884,
+      "estimated_capture_time": "2025-07-27T23:01:00",
+      "hours_before_pc": 9,
+      "filename": "sleep_snapshot_20250727_2301_frame029.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_2301_frame029.jpg"
+    },
+    {
+      "frame_number": 30,
+      "video_timestamp_seconds": 20.930232558139533,
+      "estimated_capture_time": "2025-07-27T23:01:00",
+      "hours_before_pc": 9,
+      "filename": "sleep_snapshot_20250727_2301_frame030.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250727_2301_frame030.jpg"
+    },
+    {
+      "frame_number": 31,
+      "video_timestamp_seconds": 21.627906976744185,
+      "estimated_capture_time": "2025-07-28T00:01:00",
+      "hours_before_pc": 8,
+      "filename": "sleep_snapshot_20250728_0001_frame031.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0001_frame031.jpg"
+    },
+    {
+      "frame_number": 32,
+      "video_timestamp_seconds": 22.325581395348838,
+      "estimated_capture_time": "2025-07-28T01:01:00",
+      "hours_before_pc": 7,
+      "filename": "sleep_snapshot_20250728_0101_frame032.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0101_frame032.jpg"
+    },
+    {
+      "frame_number": 33,
+      "video_timestamp_seconds": 23.023255813953487,
+      "estimated_capture_time": "2025-07-28T02:01:00",
+      "hours_before_pc": 6,
+      "filename": "sleep_snapshot_20250728_0201_frame033.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0201_frame033.jpg"
+    },
+    {
+      "frame_number": 34,
+      "video_timestamp_seconds": 23.72093023255814,
+      "estimated_capture_time": "2025-07-28T02:01:00",
+      "hours_before_pc": 6,
+      "filename": "sleep_snapshot_20250728_0201_frame034.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0201_frame034.jpg"
+    },
+    {
+      "frame_number": 35,
+      "video_timestamp_seconds": 24.41860465116279,
+      "estimated_capture_time": "2025-07-28T03:01:00",
+      "hours_before_pc": 5,
+      "filename": "sleep_snapshot_20250728_0301_frame035.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0301_frame035.jpg"
+    },
+    {
+      "frame_number": 36,
+      "video_timestamp_seconds": 25.11627906976744,
+      "estimated_capture_time": "2025-07-28T04:01:00",
+      "hours_before_pc": 4,
+      "filename": "sleep_snapshot_20250728_0401_frame036.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0401_frame036.jpg"
+    },
+    {
+      "frame_number": 37,
+      "video_timestamp_seconds": 25.813953488372093,
+      "estimated_capture_time": "2025-07-28T04:01:00",
+      "hours_before_pc": 4,
+      "filename": "sleep_snapshot_20250728_0401_frame037.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0401_frame037.jpg"
+    },
+    {
+      "frame_number": 38,
+      "video_timestamp_seconds": 26.511627906976745,
+      "estimated_capture_time": "2025-07-28T05:01:00",
+      "hours_before_pc": 3,
+      "filename": "sleep_snapshot_20250728_0501_frame038.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0501_frame038.jpg"
+    },
+    {
+      "frame_number": 39,
+      "video_timestamp_seconds": 27.209302325581394,
+      "estimated_capture_time": "2025-07-28T06:01:00",
+      "hours_before_pc": 2,
+      "filename": "sleep_snapshot_20250728_0601_frame039.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0601_frame039.jpg"
+    },
+    {
+      "frame_number": 40,
+      "video_timestamp_seconds": 27.906976744186046,
+      "estimated_capture_time": "2025-07-28T06:01:00",
+      "hours_before_pc": 2,
+      "filename": "sleep_snapshot_20250728_0601_frame040.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0601_frame040.jpg"
+    },
+    {
+      "frame_number": 41,
+      "video_timestamp_seconds": 28.6046511627907,
+      "estimated_capture_time": "2025-07-28T07:01:00",
+      "hours_before_pc": 1,
+      "filename": "sleep_snapshot_20250728_0701_frame041.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0701_frame041.jpg"
+    },
+    {
+      "frame_number": 42,
+      "video_timestamp_seconds": 29.302325581395348,
+      "estimated_capture_time": "2025-07-28T08:01:00",
+      "hours_before_pc": 0,
+      "filename": "sleep_snapshot_20250728_0801_frame042.jpg",
+      "file_path": "sleep_analysis_c250728\\sleep_snapshot_20250728_0801_frame042.jpg"
+    }
+  ],
+  "time_range": {
+    "earliest_snapshot": "2025-07-27T02:01:00",
+    "latest_snapshot": "2025-07-28T08:01:00",
+    "hours_covered": 43
+  }
+}

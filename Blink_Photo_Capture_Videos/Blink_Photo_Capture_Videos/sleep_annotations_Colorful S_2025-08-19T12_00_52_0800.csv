@@ -1,0 +1,25 @@
+timestamp,hour_before_pc,filename,clock_time_visible,sleep_state,notes
+2025-08-18 09:00,27,sleep_snapshot_20250818_0900_frame000.jpg,8:00 AM,unknown,OOB
+2025-08-18 10:00,26,sleep_snapshot_20250818_1000_frame001.jpg,9:00 AM,unknown,OOB
+2025-08-18 11:00,25,sleep_snapshot_20250818_1100_frame002.jpg,10:00 AM,unknown,
+2025-08-18 12:00,24,sleep_snapshot_20250818_1200_frame003.jpg,11:00 am,,s
+2025-08-18 13:00,23,sleep_snapshot_20250818_1300_frame004.jpg,,,s
+2025-08-18 15:00,21,sleep_snapshot_20250818_1500_frame005.jpg,s,,
+2025-08-18 16:00,20,sleep_snapshot_20250818_1600_frame006.jpg,,,
+2025-08-18 17:00,19,sleep_snapshot_20250818_1700_frame007.jpg,,,
+2025-08-18 18:00,18,sleep_snapshot_20250818_1800_frame008.jpg,,,
+2025-08-18 19:00,17,sleep_snapshot_20250818_1900_frame009.jpg,,,
+2025-08-18 20:00,16,sleep_snapshot_20250818_2000_frame010.jpg,,,
+2025-08-18 22:00,14,sleep_snapshot_20250818_2200_frame011.jpg,,,
+2025-08-18 23:00,13,sleep_snapshot_20250818_2300_frame012.jpg,,,
+2025-08-19 00:00,12,sleep_snapshot_20250819_0000_frame013.jpg,,,
+2025-08-19 01:00,11,sleep_snapshot_20250819_0100_frame014.jpg,,,
+2025-08-19 02:00,10,sleep_snapshot_20250819_0200_frame015.jpg,,,
+2025-08-19 03:00,9,sleep_snapshot_20250819_0300_frame016.jpg,,,
+2025-08-19 04:00,8,sleep_snapshot_20250819_0400_frame017.jpg,,,
+2025-08-19 06:00,6,sleep_snapshot_20250819_0600_frame018.jpg,,,
+2025-08-19 07:00,5,sleep_snapshot_20250819_0700_frame019.jpg,,,
+2025-08-19 08:00,4,sleep_snapshot_20250819_0800_frame020.jpg,,,
+2025-08-19 09:00,3,sleep_snapshot_20250819_0900_frame021.jpg,,,
+2025-08-19 10:00,2,sleep_snapshot_20250819_1000_frame022.jpg,,,
+2025-08-19 11:00,1,sleep_snapshot_20250819_1100_frame023.jpg,,,
